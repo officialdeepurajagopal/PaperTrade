@@ -1,0 +1,21 @@
+{
+  "_comment": "Seed universe: ordinary shares traded on Euronext Dublin (MIC XDUB). Verify against https://live.euronext.com/en/markets/dublin/equities/list and use 'Check universe against provider' in Settings. ISINs are left null unless verified; add them yourself. 'stampDuty' = Irish stamp duty (1%) applies to purchases (Irish-incorporated issuers).",
+  "groups": {
+    "euronext-dublin": "Listed on Euronext Dublin (XDUB)",
+    "irish-other-exchange": "Irish companies listed on other exchanges (separate group, not mixed with XDUB)"
+  },
+  "instruments": [
+    { "ticker": "A5G",  "name": "AIB Group plc",                         "providerSymbol": "A5G.IR",  "verification": "Seen in EODHD IR exchange list" },
+    { "ticker": "BIRG", "name": "Bank of Ireland Group plc",             "providerSymbol": "BIRG.IR", "verification": "Seen in EODHD IR exchange list" },
+    { "ticker": "C5H",  "name": "Cairn Homes plc",                       "providerSymbol": "C5H.IR",  "verification": "Seen in EODHD IR exchange list" },
+    { "ticker": "GVR",  "name": "Glenveagh Properties plc",              "providerSymbol": "GVR.IR",  "verification": "Seen in EODHD IR exchange list" },
+    { "ticker": "EG7",  "name": "FBD Holdings plc",                      "providerSymbol": "EG7.IR",  "verification": "Seen in EODHD IR exchange list" },
+    { "ticker": "GL9",  "name": "Glanbia plc",                           "providerSymbol": "GL9.IR",  "verification": "Seen in EODHD IR exchange list" },
+    { "ticker": "GRP",  "name": "Greencoat Renewables plc",              "providerSymbol": "GRP.IR",  "verification": "Seen in EODHD IR exchange list" },
+    { "ticker": "IRES", "name": "Irish Residential Properties REIT plc", "providerSymbol": "IRES.IR", "verification": "Seen in EODHD IR exchange list" },
+    { "ticker": "KRX",  "name": "Kingspan Group plc",                    "providerSymbol": "KRX.IR",  "verification": "Unverified — run provider check" },
+    { "ticker": "KRZ",  "name": "Kerry Group plc",                       "providerSymbol": "KRZ.IR",  "verification": "Unverified — run provider check" },
+    { "ticker": "RYA",  "name": "Ryanair Holdings plc",                  "providerSymbol": "RYA.IR",  "verification": "Unverified — run provider check" },
+    { "ticker": "UPR",  "name": "Uniphar plc",                           "providerSymbol": "UPR.IR",  "verification": "Unverified — run provider check" }
+  ]
+}

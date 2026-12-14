@@ -1,0 +1,23 @@
+{
+  "name": "irish-paper-desk",
+  "version": "0.1.0",
+  "description": "Research dashboard and paper-trading simulator for Euronext Dublin shares. No real trading.",
+  "main": "src/server.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "demo": "DATA_PROVIDER=sample DB_PATH=data/demo.sqlite node --disable-warning=ExperimentalWarning src/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/**/*.test.js\""
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^4.22.3"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  }
+}

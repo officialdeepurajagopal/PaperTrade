@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Irish Paper Desk: research and paper trading for Euronext Dublin</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">◧</span>
+      <div>
+        <div class="title">Irish Paper Desk</div>
+        <div class="sub">Euronext Dublin · research &amp; simulation</div>
+      </div>
+    </div>
+    <nav aria-label="Main">
+      <a href="#/dashboard" data-nav="dashboard">Dashboard</a>
+      <a href="#/picks" data-nav="picks">Trade ideas</a>
+      <a href="#/paper" data-nav="paper">Paper portfolio</a>
+      <a href="#/calc" data-nav="calc">Calculator</a>
+      <a href="#/sources" data-nav="sources">Sources &amp; settings</a>
+    </nav>
+    <div id="marketStatus" class="market" aria-live="polite"></div>
+  </header>
+  <div id="sampleBanner" class="sample-banner" hidden role="alert">
+    SAMPLE MODE: all prices on this screen are generated test data, not real market data. Set EODHD_API_KEY to use real (delayed) data.
+  </div>
+  <div class="disclaimer" role="note">
+    For research and simulation only. This is not financial advice. No real orders are ever placed. Scenarios are hypothetical, not predictions.
+  </div>
+  <main id="main" tabindex="-1"></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <footer class="foot">
+    Prices show their source, timestamp and delay. The app never shows a delayed or end-of-day price as live.
+  </footer>
+</body>
+</html>
